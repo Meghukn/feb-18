@@ -1,0 +1,26 @@
+Server started
+Server started
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+New Vehicle entered the gate
+vehicle entered at 2026-02-17T06:58:17.060Z
+vehicle entered at 2026-02-17T06:58:22.636Z
+vehicle entered at 2026-02-17T06:59:38.448Z
+vehicle entered at 2026-02-17T07:11:12.566Z
+vehicle entered at 2026-02-17T07:11:19.731Z
+vehicle entered at 2026-02-17T07:13:35.627Z
+vehicle entered at 2026-02-17T08:55:43.350Z
+vehicle entered at 2026-02-17T08:56:31.515Z
